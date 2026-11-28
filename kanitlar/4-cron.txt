@@ -1,0 +1,2 @@
+*/5 * * * * /home/karas/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 karas karas 591 Nov 28 14:58 duyuru.sh
