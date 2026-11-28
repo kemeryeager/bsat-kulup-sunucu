@@ -1,0 +1,2 @@
+drwxrwxr-x 2 karas kulup 4096 Nov 28 14:57 /srv/kulup
+kulup:x:1001:karas
