@@ -1,0 +1,10 @@
+Nov 28 14:58:14 kerem systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Nov 28 14:58:14 kerem systemd[1]: nginx.service: Deactivated successfully.
+Nov 28 14:58:14 kerem systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Nov 28 14:58:14 kerem systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Nov 28 14:58:14 kerem systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+127.0.0.1 - - [28/Nov/2026:14:58:56 +0300] "GET / HTTP/1.1" 200 299 "-" "Mozilla/5.0 (Windows NT 10.0; Microsoft Windows 10.0.26300; en-US) PowerShell/7.7.0"
+::1 - - [28/Nov/2026:14:59:27 +0300] "GET / HTTP/1.1" 200 299 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/6.28899.6 Chrome/156.0.8078.100 Safari/537.36 MSIX"
+::1 - - [28/Nov/2026:14:59:27 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/6.28899.6 Chrome/156.0.8078.100 Safari/537.36 MSIX"
+::1 - - [28/Nov/2026:15:00:11 +0300] "GET / HTTP/1.1" 200 328 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/6.28899.6 Chrome/156.0.8078.100 Safari/537.36 MSIX"
+::1 - - [28/Nov/2026:15:00:11 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/6.28899.6 Chrome/156.0.8078.100 Safari/537.36 MSIX"
